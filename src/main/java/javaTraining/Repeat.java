@@ -1,4 +1,4 @@
-package projava;
+package javaTraining;
 
 public class Repeat {
     public static void main(String[] args) {

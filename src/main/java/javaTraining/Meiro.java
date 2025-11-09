@@ -1,3 +1,5 @@
+package javaTraining;
+
 import java.io.IOException;
 
 public class Meiro {
